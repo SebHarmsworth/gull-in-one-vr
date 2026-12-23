@@ -1,6 +1,6 @@
 # Gull in One VR
 
-![A green on a pontoon in the harbour, with gulls walking across it](images/screenshot.png)
+![One of the ten parks: ten greens in a ring round a big scoreboard](images/screenshot.png)
 
 Mini golf in a harbour where it's far too windy to fly, so the gulls are out walking on the greens. Play on your own, or take turns with up to four players sharing one headset.
 
@@ -8,9 +8,10 @@ Mini golf in a harbour where it's far too windy to fly, so the gulls are out wal
 
 - Hold the trigger and swing gently through the ball. Let go for practice swings.
 - Thumbstick left or right turns you round the ball. Up shows the hole from above.
-- B or Y opens the menu, with the holes, the sound and Leave VR.
+- B or Y opens the menu, with the parks, the sound and Leave VR.
+- A or X turns the sound off and on.
 - Clear an arm's length all round you, and wear the wrist strap.
 
-This is a trial with six holes.
+There are ten parks of ten holes, and they get harder as you go. From any tee you can see the whole park and its scoreboard.
 
 Created by Seb Harmsworth at Seagulls Can't Fly. Built with three.js (MIT licence).
