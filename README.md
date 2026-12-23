@@ -1,8 +1,8 @@
 # Gull in One VR
 
-![One of the ten parks: ten greens in a ring round a big scoreboard](images/screenshot.png)
+![Four of the ten parks: pyramids, a volcano, a street of sweets and the moon](images/screenshot.png)
 
-Mini golf in a harbour where it's far too windy to fly, so the gulls are out walking on the greens. Play on your own, or take turns with up to four players sharing one headset.
+Crazy golf in ten worlds where the gulls can't fly: a harbour, the pyramids, a jungle, a street of sweets, the snow, a castle, a haunted wood, a volcano, under the sea and the moon. Putt past windmills, tunnels, swinging hammers, drawbridges and loops. Play on your own, or take turns with up to four players sharing one headset.
 
 **Play:** open https://sebharmsworth.github.io/gull-in-one-vr/ in your headset's browser and press Play in VR. It also plays on a phone, tablet or computer.
 
