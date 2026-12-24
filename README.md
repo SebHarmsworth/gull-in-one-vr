@@ -2,7 +2,7 @@
 
 ![Four of the ten parks: pyramids, a volcano, a street of sweets and the moon](images/screenshot.png)
 
-Crazy golf in ten worlds where the gulls can't fly: a harbour, the pyramids, a jungle, a street of sweets, the snow, a castle, a haunted wood, a volcano, under the sea and the moon. Putt past windmills, tunnels, swinging hammers, drawbridges and loops. Play on your own, or take turns with up to four players sharing one headset.
+Crazy golf in ten worlds where the gulls can't fly: a harbour, the pyramids, a jungle, a street of sweets, the snow, a castle, a haunted wood, a volcano, under the sea and the moon. Putt past windmills, tunnels, swinging hammers, drawbridges and loops. Play on your own, or take turns with up to four players sharing one headset. Type your names and they show on the scoreboard; they are kept only on your device.
 
 **Play:** open https://sebharmsworth.github.io/gull-in-one-vr/ in your headset's browser and press Play in VR. It also plays on a phone, tablet or computer.
 
